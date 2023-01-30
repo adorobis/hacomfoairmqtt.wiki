@@ -1,4 +1,12 @@
 ## Installation instructions for FreeBSD (e.g. TrueNAS) deployment:
+
+File locations when installed on FreeNAS jail:
+
+Python script: 
+`/usr/local/share/ca350/bin`
+Daemon config file: 
+`/usr/local/etc/rc.d/ca350`
+
 1. The following packages are needed:
 `sudo pkg install python3-pip python3-yaml`
 2. Create directory for the application `/usr/local/share/ca350/bin/` and copy `src/ca350.py` script to it
