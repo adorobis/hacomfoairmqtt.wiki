@@ -9,7 +9,6 @@ cd hacomfoairmqtt
 ### Edit docker-compose.yml
 
 ```yaml
-version: '2'
 
 services:    
   hassioaddon-comfoair350:
@@ -24,6 +23,15 @@ services:
       - REFRESH_INTERVAL=10
       - ENABLE_PC_MODE=False
       - DEBUG=False
+      - FAN_OUT_ABSENT=15
+      - FAN_OUT_LOW=30
+      - FAN_OUT_MID=50
+      - FAN_OUT_HIGH=70
+      - FAN_IN_ABSENT=15
+      - FAN_IN_LOW=30
+      - FAN_IN_MID=50
+      - FAN_IN_HIGH=70
+      - SETUP_FAN_LEVELS_AT_START=True
       - MQTT_SERVER=mosquitto.domain.tld
       - MQTT_PORT=1883
       - MQTT_KEEPALIVE=45
@@ -44,9 +52,12 @@ If you want to use a Serial-2-Ethernet-Converter (e. g. from <https://www.wavesh
     /usr/bin/socat -d -d pty,link="$SERIAL_PORT",raw,group-late=dialout,mode=660 tcp:"$COMFOAIR_IP":"$COMFOAIR_PORT" &
 ```
 
-Container was tested with USR-TCP232-302
+Container was tested with the following devices:
 
+* USR-TCP232-302
 <https://www.pusr.com/products/1-port-rs232-to-ethernet-converters-usr-tcp232-302.html>
+* RS232/485/422 TO POE ETH
+<https://www.waveshare.com/wiki/RS232/485/422_TO_POE_ETH_(B)>
 
 Running the container with local attached serial connection is still untested. Feedback is welcome.
 
@@ -67,10 +78,10 @@ If everything is setup correctly, you should see something like that:
 ```
 
 Additionally check the status and settings on the Serial-2-Ethernet-Device. The __TX Count / RX Count__ should increase, if communication is happening.
-![Current Status of device](docs/iot-01.png)
+![](https://github.com/adorobis/hacomfoairmqtt/blob/master/docs/iot-01.png)
 
 If you encounter some stability problems, try to disable the __RESET__ checkbox.
-![Current Status of device](docs/iot-02.png)
+![](https://github.com/adorobis/hacomfoairmqtt/blob/master/docs/iot-02.png)
 
 If you want to connect more than one device, increase the number of concurrent connection.
-![Current Status of device](docs/iot-03.png)
+![](https://github.com/adorobis/hacomfoairmqtt/blob/master/docs/iot-03.png)
