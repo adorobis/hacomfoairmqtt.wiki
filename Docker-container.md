@@ -11,9 +11,9 @@ cd hacomfoairmqtt
 ```yaml
 
 services:    
-  hassioaddon-comfoair350:
-    image: k42sde/hassioaddon-comfoair350:latest
-    container_name: hassioaddon-comfoair350
+  comfoair:
+    image: adorobis/hacomfoairmqtt:latest
+    container_name: comfoair
     environment:
       - SOCAT=True
       - COMFOAIR_IP=192.168.1.50
