@@ -52,14 +52,25 @@ If you want to use a Serial-2-Ethernet-Converter (e. g. from <https://www.wavesh
     /usr/bin/socat -d -d pty,link="$SERIAL_PORT",raw,group-late=dialout,mode=660 tcp:"$COMFOAIR_IP":"$COMFOAIR_PORT" &
 ```
 
+### Tested RS232 - Network devices
 Container was tested with the following devices:
 
 * USR-TCP232-302
 <https://www.pusr.com/products/1-port-rs232-to-ethernet-converters-usr-tcp232-302.html>
+***
 * RS232/485/422 TO POE ETH (B)
 <https://www.waveshare.com/wiki/RS232/485/422_TO_POE_ETH_(B)>
+
+Power over ethernet (PoE)
+
+***
+
 * RS232/485 TO WIFI ETH (B)
 <https://www.waveshare.com/wiki/RS232/485_TO_WIFI_ETH_(B)>
+
+Can be powered by 12VDC available on the Comfoair unit. No additional external cabling required.
+
+***
 
 Running the container with local attached serial connection is still untested. Feedback is welcome.
 
