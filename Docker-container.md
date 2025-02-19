@@ -56,8 +56,10 @@ Container was tested with the following devices:
 
 * USR-TCP232-302
 <https://www.pusr.com/products/1-port-rs232-to-ethernet-converters-usr-tcp232-302.html>
-* RS232/485/422 TO POE ETH
+* RS232/485/422 TO POE ETH (B)
 <https://www.waveshare.com/wiki/RS232/485/422_TO_POE_ETH_(B)>
+* RS232/485 TO WIFI ETH (B)
+<https://www.waveshare.com/wiki/RS232/485_TO_WIFI_ETH_(B)>
 
 Running the container with local attached serial connection is still untested. Feedback is welcome.
 
