@@ -1,12 +1,14 @@
-With very little knowledge in Linux or Python I needed quite some time to get this running, thanks a lot to adorobis, dapolux and many other contributors!
+# Pi OS
 
-My setup is a dedicated Pi Zero W running Pi OS with a RS232 to USB adapter which is publishing the Comfoair MQTT data to the MQTT-broker.
+## This is a simple guide for installing hacomfoairmqtt on a dedicated Raspberry PI running Pi OS.
+
+It was tested on a Pi Zero W with a RS232 to USB adapter.
 
 I tried to follow [this beginner’s guide from Dapolux](https://community.home-assistant.io/t/zehnder-comfoair-ca350-integration-via-serial-connection-rs232-and-mqtt/173243/33?page=12) from 2021 and found out that some things must have changed in Pi OS or linux packages over the years, this is what worked for me.
 
 So this is my August 2025 version of the Hacomfoairmqtt installation:
 
-I started with a clean install of PI OS legacy (bullseye) 32 bit on my PI Zero W uisng Pi Imager. Might work with later versions as well, but I ran into some issues with python there. In Pi Imagers options, set Wifi and a user for ssl.
+Start with a clean install of PI OS legacy (bullseye) 32 bit using Pi Imager. Might work with later versions as well, but I ran into some issues with python there. In Pi Imagers options, set Wifi and a user and password for ssl.
 
 Then:
 
