@@ -32,7 +32,7 @@ Look-up SerialPort device id for integration in config.ini
 
     ls /dev/serial/by-id
 
-Open config.ini wth nano editor and change SerialPort, MQTT-Server, user and Password for MQTT-Broker and save (Ctrl + O, Ctrl + X)
+Open config.ini with nano editor and change SerialPort, MQTT-Server, user and Password for MQTT-Broker and save (Ctrl + O, Ctrl + X)
 
     sudo nano /usr/local/share/ca350/bin/config.ini
 
